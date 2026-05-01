@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ถึงคนพิเศษ 💖</title>
+<style>
+body{
+    margin:0;
+    padding:0;
+    font-family:'Segoe UI',sans-serif;
+    background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+.card{
+    background:white;
+    padding:40px;
+    border-radius:25px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.15);
+    text-align:center;
+    max-width:500px;
+    animation:fadeIn 1.2s ease;
+}
+h1{
+    color:#ff4b7d;
+}
+p{
+    font-size:18px;
+    color:#444;
+}
+button{
+    background:#ff4b7d;
+    color:white;
+    border:none;
+    padding:15px 25px;
+    border-radius:30px;
+    font-size:18px;
+    cursor:pointer;
+    transition:0.3s;
+}
+button:hover{
+    background:#ff2e67;
+    transform:scale(1.05);
+}
+#message{
+    margin-top:20px;
+    font-size:22px;
+    color:#ff4b7d;
+    min-height:40px;
+}
+@keyframes fadeIn{
+    from{opacity:0;transform:translateY(20px);}
+    to{opacity:1;transform:translateY(0);}
+}
+</style>
+</head>
+<body>
+
+<div class="card">
+    <h1>สวัสดีคับสุดสวยของผม ❤️</h1>
+    <p>เค้ามีบางอย่างจะบอกเธออ่ะ... กดดูสิ 😊</p>
+
+    <button onclick="nextMessage()">กดตรงนี้ๆ</button>
+
+    <div id="message"></div>
+</div>
+
+<script>
+const texts = [
+    "เธอน่ารักมากๆเลยนะ 😊",
+    "รอยยิ้มเธอทำให้โลกเค้าสดใส ☀️",
+    "ได้โทรคุยกับเธอแล้วมีความสุขมากๆ 💕",
+    "อยู่ด้วยแล้วสบายใจมาก 🌷",
+    "จริงๆแล้ว...",
+    "เราชอบเธอนะ ❤️",
+    "ละก็รักเธอนะคับ อิอิ 💘"
+];
+
+let index = 0;
+
+function nextMessage(){
+    document.getElementById("message").innerText = texts[index];
+    index++;
+
+    if(index >= texts.length){
+        index = 0; // วนใหม่
+    }
+}
+</script>
+
+</body>
+</html>
